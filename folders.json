@@ -1,0 +1,6 @@
+{
+  "NM MedStaff Policies 30Nov26": { "label": "MedStaff", "scope": "hospital-wide" },
+  "Emergency Department": { "label": "Emergency Department" },
+  "Cardiology": { "label": "Cardiology" },
+  "Oncology": { "label": "Oncology" }
+}
